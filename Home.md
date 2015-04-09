@@ -1,7 +1,7 @@
-# Core platform Development Team
+# Core platform Development Team<br><br>
 
-VP of engineering
-Number of position 1. 
+## VP of engineering<br>
+### Number of position 1<br>
 Roles and responsibilities:
 * Formulate and deploy long-term strategic plans for acquiring and enabling efficient and cost-effective information processing and communication technologies.
 * Manage IT department operational and strategic planning, including business requirements, project planning, and organizing and negotiating the allocation of resources.
