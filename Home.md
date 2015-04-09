@@ -63,3 +63,16 @@ Roles and Responsibilities:
 * Establish commitments and produce production ready software every sprint
 * Translate and enhance designs and style guides provided by the design team into functional user interfaces, ensuring cross browser compatibility and performance
 * Participate in the design and development of aesthetic, highly usable, responsive web pages
+
+
+# Offshore Development Center
+
+## Support Engineers
+### Openings 3<br>
+Tentative Start Date 07/06/2015
+
+* Design, develop, and test pdf mapping module.
+* Preparing, updating and maintaining relevant test documentation, including test scripts, diagrams and examples 
+* Assist in testing, identifying and coordinating re-test of deficiencies and issues via JIRA as workflow actions
+* Perform software validation, completing the test script and documenting the evidence of testing to ensure the software is acceptable
+
