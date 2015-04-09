@@ -52,4 +52,14 @@ Job Profile:
 * Excellent communication and interpersonal skills, effort estimates and status reporting 
 * Experience in using Github
 
+## Application Engineer (Front End)
+### Openings 2<br>
+Tentative Start Date 05/18/2015
 
+Roles and Responsibilities:
+
+* Design, develop, and test web-based applications.
+* Execute front-end engineering using Object-Oriented JavaScript, various JavaScript libraries and micro frameworks (jQuery, RequireJS/Angular, Prototype, Backbone), HTML, CSS and LESS
+* Establish commitments and produce production ready software every sprint
+* Translate and enhance designs and style guides provided by the design team into functional user interfaces, ensuring cross browser compatibility and performance
+* Participate in the design and development of aesthetic, highly usable, responsive web pages
