@@ -1,7 +1,8 @@
-# Core platform Development Team<br><br>
+# Core platform Development Team<br>
 
 ## VP of engineering<br>
 ### Number of position 1<br>
+Tentative Start Date 04/06/2015
 Roles and responsibilities:
 * Formulate and deploy long-term strategic plans for acquiring and enabling efficient and cost-effective information processing and communication technologies.
 * Manage IT department operational and strategic planning, including business requirements, project planning, and organizing and negotiating the allocation of resources.
@@ -10,6 +11,8 @@ Roles and responsibilities:
 
 ## Senior Engineer
 ### Number of position 1.<br>
+Tentative Start Date 05/04/2015
+
 Roles and Responsibilities:
 * Design, develop, and test web-based applications 
 * Interface and communicate with Customers, Project Managers, Product Management and back-office Development teams, as needed, for diverse projects 
