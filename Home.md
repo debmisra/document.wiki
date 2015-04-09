@@ -1,22 +1,23 @@
-Core platform Development Team
+# Core platform Development Team
 
 VP of engineering
-# of position 1. 
+Number of position 1. 
 Roles and responsibilities:
-• Formulate and deploy long-term strategic plans for acquiring and enabling efficient and cost-effective information processing and communication technologies.
-• Manage IT department operational and strategic planning, including business requirements, project planning, and organizing and negotiating the allocation of resources.
-• Where necessary, re-engineer applications support to ensure it aligns with business processes, tactical planning, and strategic vision.
-• Define and communicate project milestones, service level agreements, and resource allocation to executive team, department leads, support staff, and end users.
+* Formulate and deploy long-term strategic plans for acquiring and enabling efficient and cost-effective information processing and communication technologies.
+* Manage IT department operational and strategic planning, including business requirements, project planning, and organizing and negotiating the allocation of resources.
+* Where necessary, re-engineer applications support to ensure it aligns with business processes, tactical planning, and strategic vision.
+* Define and communicate project milestones, service level agreements, and resource allocation to executive team, department leads, support staff, and end users.
 
-Senior Engineer
-# of position 1.
+## Senior Engineer
+### Number of position 1.<br>
 Roles and Responsibilities:
-• Design, develop, and test web-based applications 
-• Interface and communicate with Customers, Project Managers, Product Management and back-office Development teams, as needed, for diverse projects 
-• Code all aspects of the applications and often design the software architecture 
-• Perform end-to-end testing of the application, including any server components with which the app might interface • Utilize agile development methodology 
-• Provide support to Professional Services on consulting engagements 
-• Create user documentation 
-• Act as a subject matter expert for Application Engineers
+* Design, develop, and test web-based applications 
+* Interface and communicate with Customers, Project Managers, Product Management and back-office Development teams, as needed, for diverse projects 
+* Code all aspects of the applications and often design the software architecture 
+* Perform end-to-end testing of the application, including any server components with which the app might interface 
+* Utilize agile development methodology 
+* Provide support to Professional Services on consulting engagements 
+* Create user documentation 
+* Act as a subject matter expert for Application Engineers
 
 
